@@ -5,4 +5,4 @@ window.MT7_API = "https://script.google.com/macros/s/AKfycbyoh7nYNGLCJgbQTrtLETi
 // Хоосон [] үлдээж болно.
 window.MT7_CLASSES = ["7а", "7б", "7в", "7г"];
 // Сервергүй (офлайн) үед багшийн нууц код
-window.MT7_OFFLINE_PIN = "1234";
+window.MT7_OFFLINE_PIN = "TUUL1213";
